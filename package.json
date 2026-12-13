@@ -1,0 +1,65 @@
+{
+  "name": "dsh-session-handoff",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Export a DeepSeek Harness conversation as a self-contained handoff document and continue it in a new session.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rissella2-roii/dsh-session-handoff.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./docs/*": "./docs/*"
+  },
+  "files": [
+    "index.js",
+    "handoff.js",
+    "store.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    },
+    "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "session",
+    "handoff",
+    "export",
+    "context",
+    "continuation"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0"
+  },
+  "scripts": {
+    "check": "node --check client.js"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session handoff",
+    "description": "Export a DeepSeek Harness conversation as one self-contained Markdown handoff document, then continue it in a new session. The composer toolbar gains an \"Export session\" chip with two choices: open a new session with the continue instruction already in its composer, or save the document only. A sidebar-foot \"Session history\" row lists stored handoffs and can reopen or permanently delete each one, and a gear in that dialog changes the export folder. The export reads a detached session snapshot, makes no model request, and writes only to the configured local folder.",
+    "detail": "docs/DETAIL.md"
+  }
+}
